@@ -10,7 +10,7 @@ The second container  here is the nginx box which is currently a simple static w
 
 
 Its easy, we just need to run the following command
-docker-compose up -d
+    docker-compose up -d
 
 This will build the docker images using the respective docker files and spin up containers
 In our case we will have one running container for the nginx service while  the first one will be discarded , as there is no need to leave that one running in production mode.
